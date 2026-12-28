@@ -1,0 +1,13 @@
+{
+  "repo": "NarutoStorm3iOS",
+  "revision": "86f0fb316580d9a056b0724b604a25e44473f706",
+  "title": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst",
+  "disc": "1",
+  "media": "2576927D",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "3dcf81775e8ae754752014c7a947e577f5c8fcba2cc194a51cf44d936e192f56"
+    }
+  ]
+}
